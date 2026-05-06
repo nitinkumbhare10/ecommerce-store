@@ -1,0 +1,251 @@
+Neeche **E-commerce Store (React-only)** ke liye complete **PRD + Antigravity prompts** diya gaya hai. Isko use karke tum directly project generate/iterate kar sakte ho 🚀
+
+---
+
+# 🧾 PRODUCT REQUIREMENTS DOCUMENT (PRD)
+
+## 📌 Product Name
+
+**ShopSphere – React E-commerce Store**
+
+---
+
+## 🎯 Objective
+
+Users ko products browse karne, cart me add karne aur checkout flow simulate karne ka smooth experience dena.
+
+---
+
+## 👤 Target Users
+
+* Online shoppers
+* Demo portfolio viewers (recruiters)
+
+---
+
+## 🧠 Core Value
+
+👉 Clean UI + smooth UX
+👉 Real-world shopping experience (frontend only)
+
+---
+
+## ⚙️ Core Features
+
+### 1. Product Listing
+
+* Grid layout (cards)
+* Product image, title, price
+* Rating (optional)
+
+---
+
+### 2. Product Detail Page
+
+* Image preview
+* Description
+* Add to cart button
+
+---
+
+### 3. Cart System (IMPORTANT)
+
+* Add/remove items
+* Quantity increase/decrease
+* Total price calculation
+
+---
+
+### 4. Search + Filter
+
+* Search by name
+* Filter by category
+* Sort (price low → high)
+
+---
+
+### 5. Checkout (UI Only)
+
+* Form (name, address, payment)
+* Order summary
+
+---
+
+### 6. Wishlist ❤️
+
+* Save favorite items
+
+---
+
+### 7. Dark Mode 🌙
+
+* Toggle theme
+
+---
+
+## 🧱 Tech Stack
+
+* React (Vite)
+* useState / useReducer
+* Context API (cart state)
+* localStorage (persist cart)
+* Routing via React Router
+
+---
+
+## 🗂️ Folder Structure
+
+```id="fs2"
+src/
+ ├── components/
+ │    ├── Navbar.jsx
+ │    ├── ProductCard.jsx
+ │    ├── CartItem.jsx
+ │
+ ├── pages/
+ │    ├── Home.jsx
+ │    ├── ProductDetails.jsx
+ │    ├── Cart.jsx
+ │    ├── Checkout.jsx
+ │
+ ├── context/
+ │    ├── CartContext.jsx
+ │
+ ├── data/
+ │    ├── products.js
+ │
+ ├── App.jsx
+ ├── main.jsx
+```
+
+---
+
+## 🧮 Core Logic
+
+### Cart Logic
+
+* Add item → increase quantity
+* Remove item → delete from cart
+* Calculate total dynamically
+
+---
+
+## 🎨 UI Requirements
+
+* Modern card-based layout
+* Clean navbar
+* Responsive grid
+* Smooth hover effects
+
+---
+
+## 🚀 MVP Scope
+
+* Product list
+* Cart system
+* Basic checkout
+
+---
+
+## ⭐ Future Scope
+
+* Payment integration
+* Backend API
+* User login system
+
+---
+
+# 🤖 ANTIGRAVITY PROMPTS
+
+## 🟢 1. Full App Generator Prompt
+
+```id="eco1"
+Build a complete React (Vite) E-commerce Store frontend.
+
+Requirements:
+- Product listing page with grid layout
+- Product details page
+- Cart system (add/remove/update quantity)
+- Checkout page (UI only)
+- Search and filter functionality
+- Wishlist feature
+- Dark mode toggle
+- Responsive design
+
+Tech:
+- React hooks
+- Context API for cart state
+- React Router for navigation
+- localStorage for persistence
+
+Structure:
+- Components: Navbar, ProductCard, CartItem
+- Pages: Home, ProductDetails, Cart, Checkout
+- Context: CartContext
+- Data: static product list
+
+Return full working code for all files.
+```
+
+---
+
+## 🟡 2. Cart Logic Prompt (Refinement)
+
+```id="eco2"
+Improve cart logic for React e-commerce app.
+
+Conditions:
+- Prevent duplicate items (increase quantity instead)
+- Update total price dynamically
+- Handle remove and quantity decrease correctly
+- Persist cart in localStorage
+- Keep logic clean using useReducer
+
+Return optimized CartContext code.
+```
+
+---
+
+## 🔵 3. UI Upgrade Prompt
+
+```id="eco3"
+Upgrade UI of React e-commerce app.
+
+Add:
+- Modern product cards
+- Smooth hover animations
+- Attractive navbar
+- Better spacing and typography
+- Premium SaaS-like design
+
+Make it visually appealing and responsive.
+```
+
+---
+
+## 🟣 4. Feature Upgrade Prompt
+
+```id="eco4"
+Add advanced features:
+- Category filter sidebar
+- Price range filter
+- Sort by rating and price
+- Wishlist page
+- Loading skeletons
+
+Keep components reusable and scalable.
+```
+
+---
+
+# 🎯 Resume Line
+
+```id="eco5"
+Developed a React-based E-commerce Store with cart management, product filtering, and state persistence using Context API and localStorage.
+```
+
+---
+
+Agar chaho:
+👉 mai next step me **CartContext ka perfect code (interview-level clean)** bana deta hoon
+👉 ya tumhare liye **premium UI design (dark blue/orange SaaS style)** bhi ready kar deta hoon 🔥
